@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors - Deep forest trust, adventure confidence */
+  --color-primary: #2D5A27; /* custom forest green */
+  --color-primary-50: #F0F7EF; /* very light forest */
+  --color-primary-100: #D4E8D1; /* light forest */
+  --color-primary-200: #A9D1A3; /* medium light forest */
+  --color-primary-300: #7EBA75; /* medium forest */
+  --color-primary-400: #53A347; /* medium dark forest */
+  --color-primary-500: #2D5A27; /* base forest */
+  --color-primary-600: #245119; /* dark forest */
+  --color-primary-700: #1B480B; /* darker forest */
+  --color-primary-800: #123F00; /* very dark forest */
+  --color-primary-900: #0A3600; /* deepest forest */
+
+  /* Secondary Colors - Warm earth connection, authentic grounding */
+  --color-secondary: #8B4513; /* saddle brown */
+  --color-secondary-50: #F7F1ED; /* very light brown */
+  --color-secondary-100: #EDE0D4; /* light brown */
+  --color-secondary-200: #DBC1A9; /* medium light brown */
+  --color-secondary-300: #C9A27E; /* medium brown */
+  --color-secondary-400: #B78353; /* medium dark brown */
+  --color-secondary-500: #8B4513; /* base brown */
+  --color-secondary-600: #7A3A0F; /* dark brown */
+  --color-secondary-700: #692F0B; /* darker brown */
+  --color-secondary-800: #582407; /* very dark brown */
+  --color-secondary-900: #471903; /* deepest brown */
+
+  /* Accent Colors - Sunset inspiration, action moments */
+  --color-accent: #FF6B35; /* orange red */
+  --color-accent-50: #FFF4F1; /* very light orange */
+  --color-accent-100: #FFE4DB; /* light orange */
+  --color-accent-200: #FFC9B7; /* medium light orange */
+  --color-accent-300: #FFAE93; /* medium orange */
+  --color-accent-400: #FF8C64; /* medium dark orange */
+  --color-accent-500: #FF6B35; /* base orange */
+  --color-accent-600: #E55A2B; /* dark orange */
+  --color-accent-700: #CC4921; /* darker orange */
+  --color-accent-800: #B23817; /* very dark orange */
+  --color-accent-900: #99270D; /* deepest orange */
+
+  /* Background Colors */
+  --color-background: #FEFEFE; /* clean canvas */
+  --color-surface: #F8F6F3; /* subtle warmth */
+
+  /* Text Colors */
+  --color-text-primary: #1A1A1A; /* gray-900 equivalent */
+  --color-text-secondary: #666666; /* gray-500 equivalent */
+
+  /* Status Colors */
+  --color-success: #4A7C59; /* natural achievement green */
+  --color-success-50: #F0F7F2; /* very light success */
+  --color-success-100: #D4E8DA; /* light success */
+  --color-success-200: #A9D1B5; /* medium light success */
+  --color-success-300: #7EBA90; /* medium success */
+  --color-success-400: #53A36B; /* medium dark success */
+  --color-success-500: #4A7C59; /* base success */
+  --color-success-600: #3F6B4C; /* dark success */
+  --color-success-700: #345A3F; /* darker success */
+  --color-success-800: #294932; /* very dark success */
+  --color-success-900: #1E3825; /* deepest success */
+
+  --color-warning: #D2691E; /* chocolate orange */
+  --color-warning-50: #FBF5F0; /* very light warning */
+  --color-warning-100: #F5E6D4; /* light warning */
+  --color-warning-200: #EBCDA9; /* medium light warning */
+  --color-warning-300: #E1B47E; /* medium warning */
+  --color-warning-400: #D79B53; /* medium dark warning */
+  --color-warning-500: #D2691E; /* base warning */
+  --color-warning-600: #B85A1A; /* dark warning */
+  --color-warning-700: #9E4B16; /* darker warning */
+  --color-warning-800: #843C12; /* very dark warning */
+  --color-warning-900: #6A2D0E; /* deepest warning */
+
+  --color-error: #B22222; /* fire brick */
+  --color-error-50: #F9F0F0; /* very light error */
+  --color-error-100: #F0D4D4; /* light error */
+  --color-error-200: #E1A9A9; /* medium light error */
+  --color-error-300: #D27E7E; /* medium error */
+  --color-error-400: #C35353; /* medium dark error */
+  --color-error-500: #B22222; /* base error */
+  --color-error-600: #9B1D1D; /* dark error */
+  --color-error-700: #841818; /* darker error */
+  --color-error-800: #6D1313; /* very dark error */
+  --color-error-900: #560E0E; /* deepest error */
+
+  /* Shadows */
+  --shadow-subtle: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  /* Transitions */
+  --transition-smooth: all 300ms ease-out;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-primary-600 focus:ring-2 focus:ring-primary-300;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-secondary-600 focus:ring-2 focus:ring-secondary-300;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-accent-600 focus:ring-2 focus:ring-accent-300;
+  }
+
+  .card {
+    @apply bg-white rounded-lg p-6 shadow-card transition-all duration-300 hover:shadow-elevated;
+  }
+
+  .form-input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-300 focus:border-primary-500 transition-all duration-300;
+  }
+}

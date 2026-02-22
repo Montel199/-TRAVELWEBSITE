@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Hub - WanderPath</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <meta name="description" content="Join the WanderPath community of conscious travelers. Share stories, find travel buddies, exchange tips, and connect with fellow adventurers around the world.">
+  
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fwanderwise1675back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9"></script>
+  <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+  </head>
+<body class="bg-background">
+
+    <nav class="bg-white shadow-card sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 text-primary mr-3" viewBox="0 0 32 32" fill="currentColor">
+                        <path d="M16 2L20.5 10.5L30 12L22 20L24.5 30L16 25L7.5 30L10 20L2 12L11.5 10.5L16 2Z"/>
+                        <circle cx="16" cy="16" r="3" fill="white"/>
+                    </svg>
+                    <span class="font-display font-bold text-xl text-primary">WanderPath</span>
+                </div>
+
+            
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="destination_discovery.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Destinations</a>
+                    <a href="experience_planner.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Plan Trip</a>
+                    <a href="community_hub.html" class="text-primary font-medium border-b-2 border-primary pb-1">Community</a>
+                    <a href="safety_support.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Support</a>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 text-text-secondary hover:text-primary transition-colors duration-300">
+                        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </button>
+                    <a href="personal_dashboard.html" class="btn-primary">Dashboard</a>
+                    
+                    <button class="md:hidden p-2 text-text-secondary hover:text-primary">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="relative py-20 bg-gradient-to-br from-primary-50 to-surface overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" fill="none">
+                <circle cx="20" cy="20" r="2" fill="currentColor" class="text-primary"/>
+                <circle cx="80" cy="30" r="1.5" fill="currentColor" class="text-accent"/>
+                <circle cx="60" cy="70" r="2.5" fill="currentColor" class="text-secondary"/>
+                <circle cx="30" cy="80" r="1" fill="currentColor" class="text-primary"/>
+                <circle cx="90" cy="60" r="2" fill="currentColor" class="text-accent"/>
+            </svg>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-12">
+                <h1 class="font-display text-5xl md:text-6xl font-bold text-text-primary mb-6">
+                    Join Our <span class="text-primary">Travel Tribe</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary max-w-3xl mx-auto mb-8">
+                    Connect with conscious travelers, share your stories, and discover the world through the eyes of fellow adventurers
+                </p>
+    
+                <div class="flex flex-wrap justify-center gap-8 mb-8">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-primary">47K+</div>
+                        <div class="text-sm text-text-secondary">Active Travelers</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-accent">12K+</div>
+                        <div class="text-sm text-text-secondary">Stories Shared</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-secondary">185+</div>
+                        <div class="text-sm text-text-secondary">Countries</div>
+                    </div>
+                </div>
+
+                <button class="btn-primary text-lg px-8 py-4">
+                    Share Your Story
+                    <svg class="h-5 w-5 ml-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white border-b border-gray-200 sticky top-16 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex space-x-8 overflow-x-auto py-4">
+                <button class="whitespace-nowrap pb-2 px-1 border-b-2 border-primary text-primary font-medium">
+                    Travel Stories
+                </button>
+                <button class="whitespace-nowrap pb-2 px-1 border-b-2 border-transparent text-text-secondary hover:text-primary transition-colors duration-300">
+                    Photo Journals
+                </button>
+                <button class="whitespace-nowrap pb-2 px-1 border-b-2 border-transparent text-text-secondary hover:text-primary transition-colors duration-300">
+                    Travel Buddies
+                </button>
+                <button class="whitespace-nowrap pb-2 px-1 border-b-2 border-transparent text-text-secondary hover:text-primary transition-colors duration-300">
+                    Q&A Forums
+                </button>
+                <button class="whitespace-nowrap pb-2 px-1 border-b-2 border-transparent text-text-secondary hover:text-primary transition-colors duration-300">
+                    Tips Exchange
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Stories Section -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-12">
+                <div>
+                    <h2 class="font-display text-4xl font-bold text-text-primary mb-4">
+                        Featured <span class="text-accent">Stories</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary">Transformative journeys from our community</p>
+                </div>
+                <button class="btn-secondary">
+                    View All Stories
+                    <svg class="h-4 w-4 ml-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Featured Story 1 -->
+                <article class="bg-white rounded-2xl shadow-card hover:shadow-elevated transition-all duration-300 overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1604290522770-ac3c713ec81d" 
+                             alt="Solo female traveler standing on mountain peak in Nepal, arms raised in triumph against dramatic sunrise sky"
+                             class="w-full h-64 object-cover"
+                             onerror="this.src='https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=2000'; this.onerror=null;">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">Featured</span>
+                        </div>
+                        <div class="absolute bottom-4 right-4">
+                            <div class="flex items-center space-x-2">
+                                <svg class="h-4 w-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-white text-sm font-medium">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <img src="https://images.unsplash.com/photo-1730324802221-b8e0306a58a7" 
+                                 alt="Profile photo of Sarah Chen, verified community member and solo travel expert"
+                                 class="w-12 h-12 rounded-full object-cover mr-4"
+                                 onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                            <div>
+                                <h3 class="font-semibold text-text-primary">Sarah Chen</h3>
+                                <div class="flex items-center text-sm text-text-secondary">
+                                    <svg class="h-4 w-4 mr-1 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Verified Traveler • 23 countries
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="font-display text-xl font-semibold text-text-primary mb-3">
+                            Finding Strength in Solitude: My Solo Nepal Adventure
+                        </h4>
+                        <p class="text-text-secondary mb-4">
+                            "What started as a personal challenge became a journey of self-discovery. The mountains of Nepal taught me that the greatest adventures happen when you step outside your comfort zone..."
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                <span>Oct 15, 2025</span>
+                                <span>•</span>
+                                <span>8 min read</span>
+                                <span>•</span>
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                    247
+                                </div>
+                            </div>
+                            <button class="text-primary hover:text-primary-600 font-medium">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Featured Story 2 -->
+                <article class="bg-white rounded-2xl shadow-card hover:shadow-elevated transition-all duration-300 overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1725772498664-4b92d5f5d420" 
+                             alt="Traditional Japanese tea ceremony in Kyoto temple with local master and international student sharing cultural moment"
+                             class="w-full h-64 object-cover"
+                             onerror="this.src='https://images.pixabay.com/photo/2020/04/08/08/08/spring-5016266_1280.jpg'; this.onerror=null;">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium">Cultural</span>
+                        </div>
+                        <div class="absolute bottom-4 right-4">
+                            <div class="flex items-center space-x-2">
+                                <svg class="h-4 w-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-white text-sm font-medium">4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <img src="https://images.unsplash.com/photo-1661243104723-af773646a8f9" 
+                                 alt="Profile photo of Marcus Rodriguez, cultural explorer and community storyteller"
+                                 class="w-12 h-12 rounded-full object-cover mr-4"
+                                 onerror="this.src='https://images.pixabay.com/photo/2016/11/29/09/38/adult-1868750_1280.jpg'; this.onerror=null;">
+                            <div>
+                                <h3 class="font-semibold text-text-primary">Marcus Rodriguez</h3>
+                                <div class="flex items-center text-sm text-text-secondary">
+                                    <svg class="h-4 w-4 mr-1 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Verified Traveler • 31 countries
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="font-display text-xl font-semibold text-text-primary mb-3">
+                            The Art of Slow Travel: Three Months in Kyoto
+                        </h4>
+                        <p class="text-text-secondary mb-4">
+                            "Living with a local family in Kyoto changed everything I thought I knew about travel. Sometimes the most profound journeys happen when you slow down and truly connect..."
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                <span>Oct 12, 2025</span>
+                                <span>•</span>
+                                <span>12 min read</span>
+                                <span>•</span>
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                    189
+                                </div>
+                            </div>
+                            <button class="text-primary hover:text-primary-600 font-medium">Read More</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Journals Grid -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-12">
+                <div>
+                    <h2 class="font-display text-4xl font-bold text-text-primary mb-4">
+                        Photo <span class="text-primary">Journals</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary">Visual stories from around the world</p>
+                </div>
+                <button class="btn-accent">
+                    Upload Photos
+                    <svg class="h-4 w-4 ml-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Photo Journal 1 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-xl aspect-square">
+                        <img src="https://images.unsplash.com/photo-1729433321199-497f8fd7715d" 
+                             alt="Dramatic mountain landscape in Patagonia with golden hour lighting and hiking trail"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                             onerror="this.src='https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=500'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300"></div>
+                        <div class="absolute bottom-2 left-2 right-2">
+                            <div class="bg-white bg-opacity-90 backdrop-blur-sm rounded-lg p-2">
+                                <p class="text-xs font-medium text-text-primary truncate">Patagonia Dreams</p>
+                                <p class="text-xs text-text-secondary">@alex_adventures</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-2 right-2">
+                            <div class="bg-black bg-opacity-50 rounded-full p-1">
+                                <svg class="h-4 w-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Journal 2 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-xl aspect-square">
+                        <img src="https://images.unsplash.com/photo-1724762507381-ee7abc2c9c8c" 
+                             alt="Vibrant spice market in Marrakech with colorful displays and local vendors"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                             onerror="this.src='https://images.pixabay.com/photo/2017/06/20/22/14/man-2425121_1280.jpg'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300"></div>
+                        <div class="absolute bottom-2 left-2 right-2">
+                            <div class="bg-white bg-opacity-90 backdrop-blur-sm rounded-lg p-2">
+                                <p class="text-xs font-medium text-text-primary truncate">Marrakech Colors</p>
+                                <p class="text-xs text-text-secondary">@wandering_soul</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-2 right-2">
+                            <div class="bg-black bg-opacity-50 rounded-full p-1">
+                                <svg class="h-4 w-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Journal 3 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-xl aspect-square">
+                        <img src="https://images.unsplash.com/photo-1520947464205-170bb95e5d30" 
+                             alt="Serene Buddhist temple in Bali surrounded by lush tropical gardens"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                             onerror="this.src='https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=500'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300"></div>
+                        <div class="absolute bottom-2 left-2 right-2">
+                            <div class="bg-white bg-opacity-90 backdrop-blur-sm rounded-lg p-2">
+                                <p class="text-xs font-medium text-text-primary truncate">Bali Serenity</p>
+                                <p class="text-xs text-text-secondary">@mindful_travels</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-2 right-2">
+                            <div class="bg-black bg-opacity-50 rounded-full p-1">
+                                <svg class="h-4 w-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Journal 4 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-xl aspect-square">
+                        <img src="https://images.unsplash.com/photo-1635265166963-b8c27ff16db8" 
+                             alt="Ancient Greek ruins overlooking the Mediterranean sea at sunset"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                             onerror="this.src='https://images.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300"></div>
+                        <div class="absolute bottom-2 left-2 right-2">
+                            <div class="bg-white bg-opacity-90 backdrop-blur-sm rounded-lg p-2">
+                                <p class="text-xs font-medium text-text-primary truncate">Greek Odyssey</p>
+                                <p class="text-xs text-text-secondary">@history_hunter</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-2 right-2">
+                            <div class="bg-black bg-opacity-50 rounded-full p-1">
+                                <svg class="h-4 w-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Journal 5 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-xl aspect-square">
+                        <img src="https://images.unsplash.com/photo-1721633616585-3f6c10c491fe" 
+                             alt="Northern lights dancing over snow-covered landscape in Iceland"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                             onerror="this.src='https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=500'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300"></div>
+                        <div class="absolute bottom-2 left-2 right-2">
+                            <div class="bg-white bg-opacity-90 backdrop-blur-sm rounded-lg p-2">
+                                <p class="text-xs font-medium text-text-primary truncate">Iceland Magic</p>
+                                <p class="text-xs text-text-secondary">@aurora_chaser</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-2 right-2">
+                            <div class="bg-black bg-opacity-50 rounded-full p-1">
+                                <svg class="h-4 w-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Journal 6 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-xl aspect-square">
+                        <img src="https://images.unsplash.com/photo-1721157861806-ddb5e965c291" 
+                             alt="Traditional African village scene with local children playing and colorful textiles"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                             onerror="this.src='https://images.pixabay.com/photo/2017/06/20/22/14/man-2425121_1280.jpg'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300"></div>
+                        <div class="absolute bottom-2 left-2 right-2">
+                            <div class="bg-white bg-opacity-90 backdrop-blur-sm rounded-lg p-2">
+                                <p class="text-xs font-medium text-text-primary truncate">Kenya Connections</p>
+                                <p class="text-xs text-text-secondary">@culture_seeker</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-2 right-2">
+                            <div class="bg-black bg-opacity-50 rounded-full p-1">
+                                <svg class="h-4 w-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Journal 7 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-xl aspect-square">
+                        <img src="https://images.unsplash.com/photo-1578874815702-b80d752bfd55" 
+                             alt="Colorful street art and architecture in Buenos Aires neighborhood"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                             onerror="this.src='https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=500'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300"></div>
+                        <div class="absolute bottom-2 left-2 right-2">
+                            <div class="bg-white bg-opacity-90 backdrop-blur-sm rounded-lg p-2">
+                                <p class="text-xs font-medium text-text-primary truncate">Buenos Aires Art</p>
+                                <p class="text-xs text-text-secondary">@street_explorer</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-2 right-2">
+                            <div class="bg-black bg-opacity-50 rounded-full p-1">
+                                <svg class="h-4 w-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Journal 8 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-xl aspect-square">
+                        <img src="https://images.unsplash.com/photo-1509254671337-05520b685a14" 
+                             alt="Traditional Vietnamese floating market with boats full of fresh produce"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                             onerror="this.src='https://images.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300"></div>
+                        <div class="absolute bottom-2 left-2 right-2">
+                            <div class="bg-white bg-opacity-90 backdrop-blur-sm rounded-lg p-2">
+                                <p class="text-xs font-medium text-text-primary truncate">Vietnam Waters</p>
+                                <p class="text-xs text-text-secondary">@foodie_nomad</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-2 right-2">
+                            <div class="bg-black bg-opacity-50 rounded-full p-1">
+                                <svg class="h-4 w-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Buddy Matching -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-display text-4xl font-bold text-text-primary mb-4">
+                    Find Your <span class="text-accent">Travel Buddy</span>
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto mb-8">
+                    Connect with like-minded travelers for your next adventure
+                </p>
+                <button class="btn-accent text-lg px-8 py-4">
+                    Start Matching
+                    <svg class="h-5 w-5 ml-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Travel Buddy 1 -->
+                <div class="bg-white rounded-2xl shadow-card hover:shadow-elevated transition-all duration-300 p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1633101706708-3b3f3c93a692" 
+                             alt="Profile photo of Emma Thompson, wellness traveler looking for mindful travel companions"
+                             class="w-16 h-16 rounded-full object-cover mr-4"
+                             onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-text-primary">Emma Thompson</h3>
+                            <p class="text-sm text-text-secondary">Wellness Seeker • 28 years old</p>
+                            <div class="flex items-center mt-1">
+                                <svg class="h-4 w-4 text-success mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm text-text-secondary">San Francisco, CA</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-medium text-accent">95% Match</div>
+                            <div class="flex text-yellow-400 text-xs">
+                                <svg class="h-3 w-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="ml-1">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4">
+                        "Looking for mindful travel companions for a yoga retreat in Bali. Love slow travel, meditation, and authentic local experiences."
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-success-50 text-success px-2 py-1 rounded-full text-xs">🧘 Wellness</span>
+                        <span class="bg-primary-50 text-primary px-2 py-1 rounded-full text-xs">🌱 Eco-friendly</span>
+                        <span class="bg-secondary-50 text-secondary px-2 py-1 rounded-full text-xs">📸 Photography</span>
+                    </div>
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Connect</button>
+                        <button class="px-3 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors duration-300">
+                            <svg class="h-4 w-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Travel Buddy 2 -->
+                <div class="bg-white rounded-2xl shadow-card hover:shadow-elevated transition-all duration-300 p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1597916108532-949cda16d9ad" 
+                             alt="Profile photo of Jake Wilson, adventure enthusiast seeking hiking and climbing partners"
+                             class="w-16 h-16 rounded-full object-cover mr-4"
+                             onerror="this.src='https://images.pixabay.com/photo/2016/11/29/09/38/adult-1868750_1280.jpg'; this.onerror=null;">
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-text-primary">Jake Wilson</h3>
+                            <p class="text-sm text-text-secondary">Adventure Seeker • 32 years old</p>
+                            <div class="flex items-center mt-1">
+                                <svg class="h-4 w-4 text-success mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm text-text-secondary">Denver, CO</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-medium text-accent">88% Match</div>
+                            <div class="flex text-yellow-400 text-xs">
+                                <svg class="h-3 w-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="ml-1">4.7</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4">
+                        "Planning an epic trek through the Andes. Need experienced hiking partners who love early mornings and stunning views!"
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-accent-50 text-accent px-2 py-1 rounded-full text-xs">🏔️ Adventure</span>
+                        <span class="bg-primary-50 text-primary px-2 py-1 rounded-full text-xs">🥾 Hiking</span>
+                        <span class="bg-secondary-50 text-secondary px-2 py-1 rounded-full text-xs">🏕️ Camping</span>
+                    </div>
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Connect</button>
+                        <button class="px-3 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors duration-300">
+                            <svg class="h-4 w-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Travel Buddy 3 -->
+                <div class="bg-white rounded-2xl shadow-card hover:shadow-elevated transition-all duration-300 p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1663236753452-55cf7be66889" 
+                             alt="Profile photo of Sophia Martinez, cultural explorer seeking authentic local experiences"
+                             class="w-16 h-16 rounded-full object-cover mr-4"
+                             onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-text-primary">Sophia Martinez</h3>
+                            <p class="text-sm text-text-secondary">Cultural Explorer • 26 years old</p>
+                            <div class="flex items-center mt-1">
+                                <svg class="h-4 w-4 text-success mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm text-text-secondary">Barcelona, Spain</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-medium text-accent">92% Match</div>
+                            <div class="flex text-yellow-400 text-xs">
+                                <svg class="h-3 w-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="ml-1">4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4">
+                        "Passionate about immersive cultural experiences. Looking for travel companions for a food and art tour through Southeast Asia."
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-secondary-50 text-secondary px-2 py-1 rounded-full text-xs">🎭 Culture</span>
+                        <span class="bg-accent-50 text-accent px-2 py-1 rounded-full text-xs">🍜 Food</span>
+                        <span class="bg-primary-50 text-primary px-2 py-1 rounded-full text-xs">🎨 Art</span>
+                    </div>
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Connect</button>
+                        <button class="px-3 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors duration-300">
+                            <svg class="h-4 w-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Q&A Forums -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-12">
+                <div>
+                    <h2 class="font-display text-4xl font-bold text-text-primary mb-4">
+                        Travel <span class="text-secondary">Q&A</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary">Get answers from experienced travelers</p>
+                </div>
+                <button class="btn-secondary">
+                    Ask Question
+                    <svg class="h-4 w-4 ml-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Q&A Item 1 -->
+                <div class="bg-surface rounded-2xl p-6 hover:shadow-card transition-all duration-300">
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0">
+                            <img src="https://images.unsplash.com/photo-1715695209777-0ea051835973" 
+                                 alt="Profile photo of David Kim, experienced traveler asking about visa requirements"
+                                 class="w-12 h-12 rounded-full object-cover"
+                                 onerror="this.src='https://images.pixabay.com/photo/2016/11/29/09/38/adult-1868750_1280.jpg'; this.onerror=null;">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <h3 class="font-semibold text-text-primary mr-2">David Kim</h3>
+                                <span class="text-sm text-text-secondary">• 2 hours ago</span>
+                                <span class="ml-auto bg-accent-50 text-accent px-2 py-1 rounded-full text-xs">Hot Topic</span>
+                            </div>
+                            <h4 class="font-medium text-text-primary mb-2">
+                                What's the visa situation for US citizens traveling to Vietnam in 2025?
+                            </h4>
+                            <p class="text-text-secondary text-sm mb-3">
+                                Planning a 3-week trip to Vietnam and getting conflicting information about visa requirements. Has anyone traveled there recently from the US?
+                            </p>
+                            <div class="flex items-center space-x-6 text-sm text-text-secondary">
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                                    </svg>
+                                    <span>12 answers</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                    <span>28 likes</span>
+                                </div>
+                                <button class="text-primary hover:text-primary-600 font-medium">View Discussion</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q&A Item 2 -->
+                <div class="bg-surface rounded-2xl p-6 hover:shadow-card transition-all duration-300">
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0">
+                            <img src="https://images.unsplash.com/photo-1544781983-b07d14a64835" 
+                                 alt="Profile photo of Lisa Anderson, solo female traveler seeking safety advice"
+                                 class="w-12 h-12 rounded-full object-cover"
+                                 onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <h3 class="font-semibold text-text-primary mr-2">Lisa Anderson</h3>
+                                <span class="text-sm text-text-secondary">• 5 hours ago</span>
+                                <span class="ml-auto bg-success-50 text-success px-2 py-1 rounded-full text-xs">Answered</span>
+                            </div>
+                            <h4 class="font-medium text-text-primary mb-2">
+                                Best budget-friendly accommodations in Iceland for solo female travelers?
+                            </h4>
+                            <p class="text-text-secondary text-sm mb-3">
+                                Looking for safe, affordable places to stay during my 10-day Iceland road trip. Hostels, guesthouses, or unique local stays welcome!
+                            </p>
+                            <div class="flex items-center space-x-6 text-sm text-text-secondary">
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                                    </svg>
+                                    <span>8 answers</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                    <span>15 likes</span>
+                                </div>
+                                <button class="text-primary hover:text-primary-600 font-medium">View Discussion</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-surface rounded-2xl p-6 hover:shadow-card transition-all duration-300">
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0">
+                            <img src="https://images.unsplash.com/photo-1674205376117-f10e811993a7" 
+                                 alt="Profile photo of Carlos Mendez, adventure traveler asking about gear recommendations"
+                                 class="w-12 h-12 rounded-full object-cover"
+                                 onerror="this.src='https://images.pixabay.com/photo/2016/11/29/09/38/adult-1868750_1280.jpg'; this.onerror=null;">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <h3 class="font-semibold text-text-primary mr-2">Carlos Mendez</h3>
+                                <span class="text-sm text-text-secondary">• 1 day ago</span>
+                            </div>
+                            <h4 class="font-medium text-text-primary mb-2">
+                                Essential gear for trekking in the Himalayas during monsoon season?
+                            </h4>
+                            <p class="text-text-secondary text-sm mb-3">
+                                Planning a trek to Annapurna Base Camp in July. What waterproof gear and equipment would you recommend for the monsoon conditions?
+                            </p>
+                            <div class="flex items-center space-x-6 text-sm text-text-secondary">
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                                    </svg>
+                                    <span>6 answers</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                    <span>11 likes</span>
+                                </div>
+                                <button class="text-primary hover:text-primary-600 font-medium">View Discussion</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                <button class="btn-secondary">
+                    View All Questions
+                    <svg class="h-4 w-4 ml-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gradient-to-br from-primary-50 to-accent-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-display text-4xl font-bold text-text-primary mb-4">
+                    Community <span class="text-primary">Champions</span>
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Celebrating our most helpful and inspiring community members
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+                <div class="bg-white rounded-2xl shadow-card hover:shadow-elevated transition-all duration-300 p-6 text-center relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <div class="bg-accent text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">
+                            1
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1730324802221-b8e0306a58a7" 
+                         alt="Profile photo of Sarah Chen, top community contributor and travel expert"
+                         class="w-20 h-20 rounded-full object-cover mx-auto mb-4"
+                         onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                    <h3 class="font-semibold text-text-primary mb-2">Sarah Chen</h3>
+                    <p class="text-sm text-text-secondary mb-4">Top Contributor</p>
+                    <div class="flex justify-center space-x-4 text-sm">
+                        <div class="text-center">
+                            <div class="font-bold text-primary">127</div>
+                            <div class="text-text-secondary">Stories</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-bold text-accent">2.3K</div>
+                            <div class="text-text-secondary">Likes</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-bold text-secondary">45</div>
+                            <div class="text-text-secondary">Countries</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-center space-x-2">
+                        <span class="bg-accent text-white px-2 py-1 rounded-full text-xs">🏆 Expert</span>
+                        <span class="bg-primary text-white px-2 py-1 rounded-full text-xs">✈️ Verified</span>
+                    </div>
+                </div>
+
+                <!-- Rising Star -->
+                <div class="bg-white rounded-2xl shadow-card hover:shadow-elevated transition-all duration-300 p-6 text-center relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <div class="bg-secondary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">
+                            ⭐
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1730324802221-b8e0306a58a7" 
+                         alt="Profile photo of Marcus Rodriguez, rising star in the travel community"
+                         class="w-20 h-20 rounded-full object-cover mx-auto mb-4"
+                         onerror="this.src='https://images.pixabay.com/photo/2016/11/29/09/38/adult-1868750_1280.jpg'; this.onerror=null;">
+                    <h3 class="font-semibold text-text-primary mb-2">Marcus Rodriguez</h3>
+                    <p class="text-sm text-text-secondary mb-4">Rising Star</p>
+                    <div class="flex justify-center space-x-4 text-sm">
+                        <div class="text-center">
+                            <div class="font-bold text-primary">43</div>
+                            <div class="text-text-secondary">Stories</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-bold text-accent">890</div>
+                            <div class="text-text-secondary">Likes</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-bold text-secondary">18</div>
+                            <div class="text-text-secondary">Countries</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-center space-x-2">
+                        <span class="bg-secondary text-white px-2 py-1 rounded-full text-xs">🌟 Rising</span>
+                        <span class="bg-success text-white px-2 py-1 rounded-full text-xs">📸 Photographer</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-card hover:shadow-elevated transition-all duration-300 p-6 text-center relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <div class="bg-success text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">
+                            💡
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1633533452148-a9657d2c9a5f" 
+                         alt="Profile photo of Emma Thompson, helpful guide and community mentor"
+                         class="w-20 h-20 rounded-full object-cover mx-auto mb-4"
+                         onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                    <h3 class="font-semibold text-text-primary mb-2">Emma Thompson</h3>
+                    <p class="text-sm text-text-secondary mb-4">Helpful Guide</p>
+                    <div class="flex justify-center space-x-4 text-sm">
+                        <div class="text-center">
+                            <div class="font-bold text-primary">89</div>
+                            <div class="text-text-secondary">Answers</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-bold text-accent">1.2K</div>
+                            <div class="text-text-secondary">Helped</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-bold text-secondary">28</div>
+                            <div class="text-text-secondary">Countries</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-center space-x-2">
+                        <span class="bg-success text-white px-2 py-1 rounded-full text-xs">🤝 Helper</span>
+                        <span class="bg-primary text-white px-2 py-1 rounded-full text-xs">🧘 Wellness</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-8 w-8 text-accent mr-3" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2L20.5 10.5L30 12L22 20L24.5 30L16 25L7.5 30L10 20L2 12L11.5 10.5L16 2Z"/>
+                            <circle cx="16" cy="16" r="3" fill="white"/>
+                        </svg>
+                        <span class="font-display font-bold text-2xl">WanderPath</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Transforming travel through authentic experiences and meaningful connections. Your journey to self-discovery starts here.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                
+                <div>
+                    <h4 class="font-display font-semibold text-lg mb-6">Explore</h4>
+                    <ul class="space-y-3">
+                        <li><a href="destination_discovery.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Destinations</a></li>
+                        <li><a href="experience_planner.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Plan Trip</a></li>
+                        <li><a href="community_hub.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Community</a></li>
+                        <li><a href="personal_dashboard.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-semibold text-lg mb-6">Support</h4>
+                    <ul class="space-y-3">
+                        <li><a href="safety_support.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Safety Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">Travel Insurance</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-300 text-sm">
+                    © 2025 WanderPath. All Rights Reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-gray-300 hover:text-accent text-sm transition-colors duration-300">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-gray-300 hover:text-accent text-sm transition-colors duration-300">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-gray-300 hover:text-accent text-sm transition-colors duration-300">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
